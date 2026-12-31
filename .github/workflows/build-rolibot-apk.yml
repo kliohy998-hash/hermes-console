@@ -29,8 +29,18 @@ jobs:
       - name: Accept SDK licenses and install Android 36 packages
         run: |
           set -Eeuo pipefail
-          yes | sdkmanager --licenses >/dev/null 2>&1 || true
-          sdkmanager --install "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          SDKMANAGER="$(command -v sdkmanager || true)"
+          if [ -z "$SDKMANAGER" ]; then
+            for d in "${ANDROID_HOME:-}" "${ANDROID_SDK_ROOT:-}" /usr/local/lib/android-sdk /opt/android-sdk "$HOME/Android/Sdk"; do
+              [ -n "$d" ] || continue
+              found="$(find "$d" -maxdepth 5 -name sdkmanager -type f 2>/dev/null | head -1 || true)"
+              if [ -n "$found" ]; then SDKMANAGER="$found"; echo "ANDROID_SDK_ROOT=$d" >> "$GITHUB_ENV"; break; fi
+            done
+          fi
+          echo "sdkmanager: ${SDKMANAGER:-NOT FOUND}"
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" --install "platforms;android-36" "build-tools;36.0.0" "platform-tools"
 
       - name: Install dependencies
         run: flutter pub get
