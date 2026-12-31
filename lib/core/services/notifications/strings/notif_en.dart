@@ -115,7 +115,7 @@ const Map<String, String> notifEn = {
   "liveOffline": "Connection lost · retrying…",
   "liveOfflineChip": "Offline",
   "keepAliveTitle": "Hermes is working",
-  "keepAliveText": "Console keeps the connection open until it finishes",
+  "keepAliveText": "RoliBot keeps the connection open until it finishes",
   "liveFinishedTitle": "{who} · finished",
   "approvalNeedsOk": "Allow “{cmd}”?",
   "approvalNeedsOk2": "Asks permission · {what}",

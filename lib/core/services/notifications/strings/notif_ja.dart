@@ -115,7 +115,7 @@ const Map<String, String> notifJa = {
   "liveOffline": "接続が切れました · 再試行中…",
   "liveOfflineChip": "未接続",
   "keepAliveTitle": "Hermes が作業中",
-  "keepAliveText": "完了するまで Console が接続を維持します",
+  "keepAliveText": "完了するまで RoliBot が接続を維持します",
   "liveFinishedTitle": "{who} · 完了",
   "approvalNeedsOk": "「{cmd}」を許可しますか？",
   "approvalNeedsOk2": "許可のリクエスト · {what}",

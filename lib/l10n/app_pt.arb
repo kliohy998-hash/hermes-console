@@ -83,7 +83,7 @@
   "o2ConfirmChat": "Este código salva o endereço e a chave de acesso que ele traz; depois você precisará entrar no Dashboard.",
   "o2OtherCode": "Escanear outro código",
   "o2Connecting": "Conectando ao seu Hermes",
-  "o2InvalidCode": "Este código não é do Console; escaneie um código de conexão.",
+  "o2InvalidCode": "Este código não é do RoliBot; escaneie um código de conexão.",
   "o2ClipboardFailed": "Não consegui ler o link; copie-o novamente e cole aqui.",
   "o2Unreachable": "O celular não vê o seu computador; use o mesmo Wi-Fi ou ligue o Tailscale e tente novamente.",
   "o2ConnectionFailed": "Não consegui concluir a conexão; verifique sua rede e tente novamente.",
@@ -319,7 +319,7 @@
   "@homeStatusAgentConsole": {
     "description": "Etiqueta de marca cuando no hay instancia activa (sin traducir)."
   },
-  "homeNoInstances": "Conecte o Console ao seu Hermes para começar.",
+  "homeNoInstances": "Conecte o RoliBot ao seu Hermes para começar.",
   "@homeNoInstances": {
     "description": "Estado vacío del home cuando no hay ninguna instancia."
   },
@@ -508,7 +508,7 @@
     }
   },
   "themesImported": "Tema importado.",
-  "themesFutureSchema": "Este tema precisa de uma versão mais recente do Console.",
+  "themesFutureSchema": "Este tema precisa de uma versão mais recente do RoliBot.",
   "themesInvalidUtf8": "O arquivo não é UTF-8 válido.",
   "themesLimitTitle": "Limite de 16 temas",
   "themesLimitBody": "Escolha exatamente qual substituir. Nenhum é excluído automaticamente.",
@@ -2001,7 +2001,7 @@
       }
     }
   },
-  "setRestartGatewayBody": "Reinicia o processo do gateway sem atualizar nada. Útil para restabelecer a conexão com o Console ou aplicar alterações de configuração.\n\nInterrompe os turnos em andamento, inclusive o deste chat; você poderá reenviá-los depois. Continuar?",
+  "setRestartGatewayBody": "Reinicia o processo do gateway sem atualizar nada. Útil para restabelecer a conexão com o RoliBot ou aplicar alterações de configuração.\n\nInterrompe os turnos em andamento, inclusive o deste chat; você poderá reenviá-los depois. Continuar?",
   "setMigrateBody": "Migra o config.yaml de v{cur} para v{latest}.\n\nÉ uma migração ADITIVA: apenas adiciona as opções novas com o valor padrão e incrementa o número da versão. Não apaga nem altera nada da sua configuração atual.",
   "@setMigrateBody": {
     "placeholders": {
@@ -2236,7 +2236,7 @@
       }
     }
   },
-  "voiceSampleText": "Olá, sou o Console. Este é um teste de voz neural.",
+  "voiceSampleText": "Olá, sou o RoliBot. Este é um teste de voz neural.",
   "notifTitle": "Notificações",
   "notifDiagSection": "Diagnóstico",
   "notifRefreshTooltip": "Verificar novamente",
@@ -2247,8 +2247,8 @@
   "notifChannelActive": "Ativo",
   "notifChannelBlocked": "Bloqueado pelo sistema",
   "notifChannelMissing": "Ainda não criado",
-  "notifNoPermWarning": "Sem a permissão do sistema, nenhum aviso chega. Conceda-a abaixo; se você a negou antes, ative-a em Configurações do sistema › Apps › Console › Notificações.",
-  "notifChannelBlockedWarning": "Você tem a permissão, mas o canal “Alertas Hermes” está bloqueado nas configurações do sistema. Reative-o em Configurações do sistema › Apps › Console › Notificações › Alertas Hermes.",
+  "notifNoPermWarning": "Sem a permissão do sistema, nenhum aviso chega. Conceda-a abaixo; se você a negou antes, ative-a em Configurações do sistema › Apps › RoliBot › Notificações.",
+  "notifChannelBlockedWarning": "Você tem a permissão, mas o canal “Alertas Hermes” está bloqueado nas configurações do sistema. Reative-o em Configurações do sistema › Apps › RoliBot › Notificações › Alertas Hermes.",
   "notifChannelMissingWarning": "O canal é criado ao inicializar as notificações. Toque em recarregar; se ele continuar sem ser criado, envie uma notificação de teste.",
   "notifPermCardTitle": "Permissão de notificações desativada",
   "notifPermCardSub": "Conceda-a para receber avisos do agente. Nada é enviado pela rede.",
@@ -3411,7 +3411,7 @@
   "ieChecking": "Verificando…",
   "ieSignInExpired": "Não foi possível verificar o acesso ao Dashboard. Entre de novo para salvar.",
   "ieSignInAgain": "Entrar de novo",
-  "sDashboardSignInMissing": "Falta entrar no Dashboard. Sem isso, o Console não consegue abrir a conversa nem acessar suas conversas.",
+  "sDashboardSignInMissing": "Falta entrar no Dashboard. Sem isso, o RoliBot não consegue abrir a conversa nem acessar suas conversas.",
   "ieProbeOnline": "online",
   "ieProbeAuth": "auth",
   "ieProbeSessions": "sessões",
@@ -3473,10 +3473,10 @@
     }
   },
   "legacyBridgeStepAction": "Entrar",
-  "gatewayEraTitle": "O Console mudou",
+  "gatewayEraTitle": "O RoliBot mudou",
   "gatewayEraAction": "Saiba como",
   "leg3SetupTitle": "Conecte seu Hermes",
-  "leg3EraBody": "O Console agora usa o Dashboard do Hermes. Guiamos você em um passo: cole uma linha no seu computador e escaneie o código. Suas conversas continuam salvas.",
+  "leg3EraBody": "O RoliBot agora usa o Dashboard do Hermes. Guiamos você em um passo: cole uma linha no seu computador e escaneie o código. Suas conversas continuam salvas.",
   "leg3UpdatesExisting": "Atualiza sua conexão “{name}”: suas conversas continuam salvas.",
   "@leg3UpdatesExisting": {
     "placeholders": {
@@ -3488,17 +3488,17 @@
   "dashboardSetupForgotPassword": "Não sei a senha",
   "dashPasswordHelpTitle": "Definir uma nova senha",
   "dashPasswordHelpIntro": "A senha do Dashboard não pode ser vista nem recuperada: ela é trocada por uma nova no computador onde o Hermes está instalado.",
-  "dashPasswordHelpCommand": "Cole estas três linhas no Terminal desse computador. Ele pedirá um novo usuário e uma nova senha; depois, use-os aqui no Console.",
+  "dashPasswordHelpCommand": "Cole estas três linhas no Terminal desse computador. Ele pedirá um novo usuário e uma nova senha; depois, use-os aqui no RoliBot.",
   "dashPasswordHelpOthers": "Os outros celulares e navegadores continuam com a sessão aberta: mudar a senha não a encerra.",
   "dashPasswordHelpStep1": "1. Adicione estas duas linhas ao arquivo .env do Hermes (no Linux e macOS, ~/.hermes/.env).",
   "dashPasswordHelpPlaceholder": "sua-nova-senha",
   "dashPasswordHelpStep2": "2. Reinicie o Dashboard do Hermes e entre aqui com esse usuário e essa senha.",
   "bridgeGoneTitle": "Você não precisa mais do bridge",
-  "bridgeGoneBody": "O Console agora fala diretamente com o Hermes.",
+  "bridgeGoneBody": "O RoliBot agora fala diretamente com o Hermes.",
   "bridgeGoneAction": "Saiba como remover",
   "bridgeGoneLater": "Agora não",
   "bridgeRemovalTitle": "Remover o bridge",
-  "bridgeRemovalIntro": "Ele continua ligado no computador onde o Hermes está instalado, e o Console já não o usa. Escolha o sistema desse computador e cole lá esta linha.",
+  "bridgeRemovalIntro": "Ele continua ligado no computador onde o Hermes está instalado, e o RoliBot já não o usa. Escolha o sistema desse computador e cole lá esta linha.",
   "bridgeRemovalWhereTerminal": "Cole no Terminal desse computador.",
   "bridgeRemovalWhereWindows": "Cole no PowerShell desse computador.",
   "bridgeRemovalKeeps": "Remove apenas o bridge. O Hermes e este app continuam funcionando normalmente.",
@@ -4046,7 +4046,7 @@
   "setRestartingBanner": "Reiniciando o gateway após a atualização… O app se reconecta sozinho quando ele voltar.",
   "setHermesAutoUpdateTitle": "Atualizar componentes automaticamente",
   "setHermesAutoUpdateSub": "Busca atualizações do Hermes enquanto você usa a instância.",
-  "notifPermManualRoute": "A permissão continua sem ser concedida. Se o Android não mostrar mais o diálogo (foi negado antes), ative manualmente em Configurações do sistema › Apps › Console › Notificações.",
+  "notifPermManualRoute": "A permissão continua sem ser concedida. Se o Android não mostrar mais o diálogo (foi negado antes), ative manualmente em Configurações do sistema › Apps › RoliBot › Notificações.",
   "voiceSherpaLiveLabel": "Ditado rápido",
   "voiceSystemLabel": "Reconhecedor do Android",
   "voiceGuideButton": "Guia passo a passo",
@@ -4186,7 +4186,7 @@
   "voiceServerNoParameters": "O Hermes gerencia este provedor automaticamente e não publica outras opções selecionáveis.",
   "voiceServerClose": "Fechar",
   "voiceServerReadOnlyManager": "Esta instância é somente leitura; você pode inspecionar a configuração, mas não pode mudá-la.",
-  "voiceServerSecurityNote": "As credenciais que você inserir aqui são enviadas ao seu servidor Hermes. O Console não as mantém no celular nem volta a mostrá-las; o servidor controla como são armazenadas.",
+  "voiceServerSecurityNote": "As credenciais que você inserir aqui são enviadas ao seu servidor Hermes. O RoliBot não as mantém no celular nem volta a mostrá-las; o servidor controla como são armazenadas.",
   "voiceCustomInvalidConfiguration": "Verifique a URL e o formato avançado antes de salvar. A requisição deve ser um JSON válido e o nome do cabeçalho deve estar correto.",
   "voiceErrorInvalidKokoroAddress": "Digite um endereço HTTP ou HTTPS válido para o Kokoro.",
   "voiceErrorInvalidKokoroPort": "A porta do Kokoro deve estar entre 1 e 65535.",
@@ -6126,7 +6126,7 @@
     }
   },
   "cphProgressUpdatingSkills": "Atualizando skills…",
-  "cphProgressKeepOpen": "Mantenha o Console aberto até que termine.",
+  "cphProgressKeepOpen": "Mantenha o RoliBot aberto até que termine.",
   "cphDoneInstalled": "{name} instalada",
   "@cphDoneInstalled": {
     "placeholders": {
@@ -6329,7 +6329,7 @@
   "cphRowCommand": "Comando",
   "cphRowUrl": "URL",
   "cphNoPermissions": "Não declara ferramentas nem credenciais.",
-  "cphNotInstallable": "Não é possível instalar pelo Console.",
+  "cphNotInstallable": "Não é possível instalar pelo RoliBot.",
   "cphBuiltIn": "Integrada: pode ser desativada, mas não removida.",
   "cphShowAll": "Ver todas ({count})",
   "@cphShowAll": {
@@ -6457,8 +6457,8 @@
     "description": "Short label in the context pill when a compaction finished without changing anything."
   },
   "lo1216QueueParkedFromPreviousSession": "Fila em pausa desde a última sessão",
-  "s1216StartupFailedTitle": "Não foi possível iniciar o Console",
-  "s1216StartupFailedBody": "O Console não conseguiu ler os dados salvos neste celular. Nada foi apagado. Se você acabou de reiniciá-lo, desbloqueie o celular e tente novamente.",
+  "s1216StartupFailedTitle": "Não foi possível iniciar o RoliBot",
+  "s1216StartupFailedBody": "O RoliBot não conseguiu ler os dados salvos neste celular. Nada foi apagado. Se você acabou de reiniciá-lo, desbloqueie o celular e tente novamente.",
   "s1216StartupRetry": "Tentar novamente",
   "vw1215OpenOutside": "Abrir externamente",
   "vw1215Search": "Buscar no documento",
@@ -7803,7 +7803,7 @@
   "cb1215ShowLess": "Mostrar menos",
   "cb1215PlainCode": "texto",
   "linkOpenOutsideTitle": "Abrir os links fora",
-  "linkOpenOutsideDesc": "No navegador do seu celular, com suas sessões e senhas. Desligado, no navegador do Console. Toque e segure um link da lista para abri-lo no outro.",
+  "linkOpenOutsideDesc": "No navegador do seu celular, com suas sessões e senhas. Desligado, no navegador do RoliBot. Toque e segure um link da lista para abri-lo no outro.",
   "cs1215LoadingEarlier": "Carregando mensagens anteriores…",
   "tabletPickConversation": "Escolha uma conversa para abri-la aqui",
   "tabletPickProject": "Escolha um projeto para abri-lo aqui",
@@ -8107,7 +8107,7 @@
       }
     }
   },
-  "ctToolDone": "{tool, select, browser_click{ Clicou em um elemento da página} browser_fill{ Preencheu um campo do formulário} browser_navigate{ Página aberta} browser_snapshot{ Capturou um instantâneo da página} browser_take_screenshot{ Capturou a tela} browser_type{ Digitou na página} clarify{ Fez uma pergunta} cronjob{ Tarefa cron concluída} edit_file{ Arquivo editado} execute_code{ Código executado} image_generate{ Imagem gerada} list_files{ Lista de arquivos obtida} memory{ Salvo na memória} patch{ Arquivo com patch aplicado} read_file{ Arquivo lido} search_files{ Busca de arquivos concluída} session_search_recall{ Histórico de sessões pesquisado} setup_choose{ Fez uma pergunta de configuração} start_chat{ Iniciou um chat} terminal{ Comando executado} todo{ Tarefas atualizadas} vision_analyze{ Imagem analisada} web_extract{ Página web lida} web_search{ Busca na web concluída} write_file{ Arquivo escrito} delegate_task{ Tarefas delegadas} process_manage{ Processo em segundo plano gerenciado} skill_manage{ Skill atualizada} text_to_speech{ Voz gerada} send_message{ Mensagem enviada} computer_use{ Usou o computador} manage_connections{ Conexões gerenciadas} manage_catalog{ Catálogo consultado} x_search{ Busca no X concluída} fact_store{ Dados salvos usados} fact_feedback{ Dado avaliado} video_generate{ Vídeo gerado} video_analyze{ Vídeo analisado} xai_video_edit{ Vídeo editado} xai_video_extend{ Vídeo estendido} browser_scroll{ Página rolada} browser_back{ Voltou à página anterior} browser_press{ Tecla pressionada} browser_get_images{ Imagens da página listadas} browser_vision{ Página inspecionada} browser_console{ Console do navegador lido} browser_cdp{ Comando do navegador executado} browser_dialog{ Diálogo da página respondido} browser_exec{ Usou o navegador} browser_vault_list{ Logins salvos consultados} browser_vault_unlock{ Logins salvos desbloqueados} browser_vault_fill{ Login preenchido} browser_vault_save_login{ Login salvo} browser_vault_enter_code{ Código de verificação digitado} kanban_show{ Tarefa lida} kanban_list{ Tarefas listadas} kanban_create{ Tarefa criada} kanban_complete{ Tarefa concluída} kanban_block{ Tarefa bloqueada} kanban_unblock{ Tarefa desbloqueada} kanban_request_review{ Revisão pedida} kanban_request_changes{ Alterações pedidas} kanban_heartbeat{ Progresso informado} kanban_comment{ Tarefa comentada} kanban_link{ Tarefas vinculadas} kanban_attach{ Arquivo anexado à tarefa} kanban_attach_url{ Link anexado à tarefa} kanban_attachments{ Anexos da tarefa listados} desktop_project{ Projeto alterado} desktop_preview{ Pré-visualização exibida} drive_preview{ Usou a pré-visualização} annotate_preview{ Pré-visualização anotada} read_terminal{ Terminal lido} close_terminal{ Terminal fechado} read_window_below{ Janela de trás identificada} focus_pane{ Painel exibido} apply_layout{ Espaço de trabalho reorganizado} react_to_message{ Reação adicionada} gui_tour{ Tour iniciado} show_tip{ Dica exibida} discord{ Usou o Discord} discord_admin{ Servidor do Discord gerenciado} feishu_doc_read{ Documento do Feishu lido} feishu_drive_list_comments{ Comentários do Feishu listados} feishu_drive_list_comment_replies{ Respostas do Feishu listadas} feishu_drive_reply_comment{ Resposta enviada no Feishu} feishu_drive_add_comment{ Comentário adicionado no Feishu} yb_query_group_info{ Grupo do Yuanbao lido} yb_query_group_members{ Membros do Yuanbao listados} yb_send_dm{ Mensagem enviada pelo Yuanbao} yb_search_sticker{ Busca de stickers do Yuanbao concluída} yb_send_sticker{ Sticker enviado pelo Yuanbao} other{}}",
+  "ctToolDone": "{tool, select, browser_click{ Clicou em um elemento da página} browser_fill{ Preencheu um campo do formulário} browser_navigate{ Página aberta} browser_snapshot{ Capturou um instantâneo da página} browser_take_screenshot{ Capturou a tela} browser_type{ Digitou na página} clarify{ Fez uma pergunta} cronjob{ Tarefa cron concluída} edit_file{ Arquivo editado} execute_code{ Código executado} image_generate{ Imagem gerada} list_files{ Lista de arquivos obtida} memory{ Salvo na memória} patch{ Arquivo com patch aplicado} read_file{ Arquivo lido} search_files{ Busca de arquivos concluída} session_search_recall{ Histórico de sessões pesquisado} setup_choose{ Fez uma pergunta de configuração} start_chat{ Iniciou um chat} terminal{ Comando executado} todo{ Tarefas atualizadas} vision_analyze{ Imagem analisada} web_extract{ Página web lida} web_search{ Busca na web concluída} write_file{ Arquivo escrito} delegate_task{ Tarefas delegadas} process_manage{ Processo em segundo plano gerenciado} skill_manage{ Skill atualizada} text_to_speech{ Voz gerada} send_message{ Mensagem enviada} computer_use{ Usou o computador} manage_connections{ Conexões gerenciadas} manage_catalog{ Catálogo consultado} x_search{ Busca no X concluída} fact_store{ Dados salvos usados} fact_feedback{ Dado avaliado} video_generate{ Vídeo gerado} video_analyze{ Vídeo analisado} xai_video_edit{ Vídeo editado} xai_video_extend{ Vídeo estendido} browser_scroll{ Página rolada} browser_back{ Voltou à página anterior} browser_press{ Tecla pressionada} browser_get_images{ Imagens da página listadas} browser_vision{ Página inspecionada} browser_console{ RoliBot do navegador lido} browser_cdp{ Comando do navegador executado} browser_dialog{ Diálogo da página respondido} browser_exec{ Usou o navegador} browser_vault_list{ Logins salvos consultados} browser_vault_unlock{ Logins salvos desbloqueados} browser_vault_fill{ Login preenchido} browser_vault_save_login{ Login salvo} browser_vault_enter_code{ Código de verificação digitado} kanban_show{ Tarefa lida} kanban_list{ Tarefas listadas} kanban_create{ Tarefa criada} kanban_complete{ Tarefa concluída} kanban_block{ Tarefa bloqueada} kanban_unblock{ Tarefa desbloqueada} kanban_request_review{ Revisão pedida} kanban_request_changes{ Alterações pedidas} kanban_heartbeat{ Progresso informado} kanban_comment{ Tarefa comentada} kanban_link{ Tarefas vinculadas} kanban_attach{ Arquivo anexado à tarefa} kanban_attach_url{ Link anexado à tarefa} kanban_attachments{ Anexos da tarefa listados} desktop_project{ Projeto alterado} desktop_preview{ Pré-visualização exibida} drive_preview{ Usou a pré-visualização} annotate_preview{ Pré-visualização anotada} read_terminal{ Terminal lido} close_terminal{ Terminal fechado} read_window_below{ Janela de trás identificada} focus_pane{ Painel exibido} apply_layout{ Espaço de trabalho reorganizado} react_to_message{ Reação adicionada} gui_tour{ Tour iniciado} show_tip{ Dica exibida} discord{ Usou o Discord} discord_admin{ Servidor do Discord gerenciado} feishu_doc_read{ Documento do Feishu lido} feishu_drive_list_comments{ Comentários do Feishu listados} feishu_drive_list_comment_replies{ Respostas do Feishu listadas} feishu_drive_reply_comment{ Resposta enviada no Feishu} feishu_drive_add_comment{ Comentário adicionado no Feishu} yb_query_group_info{ Grupo do Yuanbao lido} yb_query_group_members{ Membros do Yuanbao listados} yb_send_dm{ Mensagem enviada pelo Yuanbao} yb_search_sticker{ Busca de stickers do Yuanbao concluída} yb_send_sticker{ Sticker enviado pelo Yuanbao} other{}}",
   "@ctToolDone": {
     "description": "What a finished tool did. Hermes Desktop's assistant.tool.titles[tool].done.",
     "placeholders": {
@@ -9438,7 +9438,7 @@
   "dashboardSetupSignIn": "Entrar",
   "dashboardSetupBrowserSignIn": "Entrar com o navegador",
   "dashboardSetupUsePasswordHere": "Usar usuário e senha aqui",
-  "dashboardSetupBrowserHandlesPassword": "A senha é digitada pelo navegador; o Console não a guarda.",
+  "dashboardSetupBrowserHandlesPassword": "A senha é digitada pelo navegador; o RoliBot não a guarda.",
   "dashboardSetupBrowserOpening": "Abrindo o navegador…",
   "dashboardSetupBrowserComeBack": "Volte aqui quando entrar.",
   "dashboardSetupBrowserIncomplete": "O login não foi concluído. Tente novamente.",
@@ -9693,9 +9693,9 @@
   "@serverStartingTitle": {
     "description": "Server warm-up: the Dashboard answered 502/503/504 and is expected back shortly (Desktop backend-health.ts)."
   },
-  "serverStartingWait": "Esperando até 3 minutos. Você pode continuar usando o Console.",
+  "serverStartingWait": "Esperando até 3 minutos. Você pode continuar usando o RoliBot.",
   "@serverStartingWait": {
-    "description": "Server warm-up: how long Console waits and that the app stays usable."
+    "description": "Server warm-up: how long RoliBot waits and that the app stays usable."
   },
   "serverStartingGaveUp": "O servidor não termina de iniciar.",
   "@serverStartingGaveUp": {
@@ -9749,7 +9749,7 @@
   "onb2PasswordUnsupported": "Este servidor não permite entrar com senha por aqui. Entre com o navegador.",
   "onb2RecoverTitle": "Recuperar o acesso",
   "leg3RecoverBody": "O usuário e a senha existem somente no computador onde o Hermes roda. Cole esta linha lá: ela cria um acesso novo, mostra o usuário e a senha e gera um código para escanear.",
-  "onb2RecoverAfter": "Depois volte ao Console e entre com a senha nova. As sessões abertas com a antiga são encerradas.",
+  "onb2RecoverAfter": "Depois volte ao RoliBot e entre com a senha nova. As sessões abertas com a antiga são encerradas.",
   "onb2RecoverOther": "Outra forma, com o comando do Hermes",
   "onb3ConfirmDashboard": "Este código salva o endereço e o acesso ao Dashboard do seu Hermes.",
   "onb3AddressHint": "https://meu-servidor.com",
@@ -9758,21 +9758,21 @@
   "onb3Unreachable": "Não consigo chegar a esse endereço",
   "onb3DontKnow": "Não sei esses dados",
   "onb3HelpStepScan": "Um código vai aparecer na tela: escaneie.",
-  "onb4WelcomeBody": "O Console é o controle do seu Hermes, o que você tem no seu computador ou em um servidor.",
+  "onb4WelcomeBody": "O RoliBot é o controle do seu Hermes, o que você tem no seu computador ou em um servidor.",
   "onb4HaveHermes": "Já tenho o Hermes",
   "onb4NoHermes": "Ainda não tenho o Hermes",
   "onb4ScanHint": "Aponte para o código na tela do seu computador",
   "onb4NoCodeTitle": "Não aparece nenhum código?",
   "onb4NoCodeBody": "Cole esta linha no computador onde está o Hermes: no Terminal, no PowerShell se for Windows, ou na janela SSH se for um servidor. Ao terminar, o código vai aparecer.",
   "onb4HelpTitle": "Instale o Hermes",
-  "onb4HelpIntro": "O Hermes vive em um computador ou servidor seu. O Console se conecta ao Dashboard dele, o painel do Hermes protegido por senha.",
+  "onb4HelpIntro": "O Hermes vive em um computador ou servidor seu. O RoliBot se conecta ao Dashboard dele, o painel do Hermes protegido por senha.",
   "onb4StepOpenTerminal": "Abra o Terminal desse computador",
   "onb4StepOpenPowerShell": "Abra o PowerShell nesse computador",
   "onb4StepWhere": "Em um servidor, a janela SSH.",
   "onb4HelpSafeTitle": "É seguro?",
   "onb4HelpSafe": "Usa o instalador oficial do Hermes. Se você já tem o Hermes, ele não mexe nele, nem no Telegram nem no Gateway. Demora alguns minutos.",
   "onb4HelpVps": "Hermes em um servidor na internet? Instale o Tailscale no servidor e neste celular, e depois cole a linha.",
-  "onb4HadPassword": "Este Hermes já tinha senha. Digite-a uma vez e o Console não a guarda.",
+  "onb4HadPassword": "Este Hermes já tinha senha. Digite-a uma vez e o RoliBot não a guarda.",
   "onb4ManualBody": "Digite o endereço, o usuário e a senha que a instalação mostrou ao terminar.",
   "connDiagTimeout": "sem resposta em {seconds} s",
   "connDiagTlsInvalid": "certificado TLS inválido: {message}",
@@ -9786,7 +9786,7 @@
   "recoveryCenterSkippedOversize": "{count, plural, =1{1 arquivo grande demais não foi restaurado.} other{{count} arquivos grandes demais não foram restaurados.}}",
   "recoveryCenterFailedDeletes": "{count, plural, =1{1 arquivo não pôde ser excluído.} other{{count} arquivos não puderam ser excluídos.}}",
   "cphPluginBlockedByScan": "A verificação de segurança bloqueou este plugin. Nada foi alterado.",
-  "dashboardAuthSessionTokenWithheld": "Este Dashboard não entrega a Console o token de sessão: ele é hospedado pelo gateway do Hermes 0.22.3 ou superior sem login. Use um Dashboard independente ou ative o login dele.",
+  "dashboardAuthSessionTokenWithheld": "Este Dashboard não entrega a RoliBot o token de sessão: ele é hospedado pelo gateway do Hermes 0.22.3 ou superior sem login. Use um Dashboard independente ou ative o login dele.",
   "i18n131ThemeExportFailed": "Não foi possível exportar.",
   "@i18n131ThemeExportFailed": {
     "description": "Manual UI copy migrated to the shared catalog."
@@ -12556,11 +12556,11 @@
   "galleryYesterday": "Ontem",
   "galleryTileLabel": "{name}, de {conversation}",
   "onbFlowTitle": "Conectar um agente",
-  "onbFlowBody": "Escolha como o Console chega ao seu Hermes. Digitar o endereço do Dashboard é o caminho mais direto.",
+  "onbFlowBody": "Escolha como o RoliBot chega ao seu Hermes. Digitar o endereço do Dashboard é o caminho mais direto.",
   "onbFlowServer": "Conectar ao meu servidor",
   "onbFlowPair": "Emparelhar com um comando",
   "onbFlowQr": "Escanear um código QR",
-  "onbFlowGuidedBody": "O Console agora usa o Dashboard do Hermes. Cole esta linha no computador onde está o Hermes e escaneie o código que aparece, ou conecte manualmente com o endereço do Dashboard. Suas conversas continuam salvas.",
+  "onbFlowGuidedBody": "O RoliBot agora usa o Dashboard do Hermes. Cole esta linha no computador onde está o Hermes e escaneie o código que aparece, ou conecte manualmente com o endereço do Dashboard. Suas conversas continuam salvas.",
   "charactersTitle": "Personagens",
   "charactersSettingsSubtitle": "Silhueta, olhos, adorno e cor do seu bot",
   "charactersAnimateTitle": "Animar bots",
@@ -13768,7 +13768,7 @@
   "agfDoneCollapse": "Ocultar concluídos",
   "agfServerPick": "Trocar de servidor",
   "agfCopyPath": "Copiar caminho",
-  "agfLaunchedHere": "↳ iniciado pelo Console",
+  "agfLaunchedHere": "↳ iniciado pelo RoliBot",
   "agfAskCommand": "Comando",
   "agfOptionSemantics": "Responder {number}: {label}",
   "@agfOptionSemantics": {
@@ -13817,7 +13817,7 @@
   "nrdQuestionsSub": "Quando o Hermes lhe pergunta algo e espera a sua resposta",
   "followedReplyTitle": "Respostas a mensagens enviadas de outro lugar",
   "followedReplyAway": "Só quando estou ausente",
-  "followedReplyHint": "Para mensagens enviadas fora deste telefone. Ausente significa que esta conversa não está visível no telefone. É a opção padrão, como nas versões anteriores. Os avisos só funcionam enquanto o Console consegue acompanhar a conversa, inclusive pelo serviço em segundo plano.",
+  "followedReplyHint": "Para mensagens enviadas fora deste telefone. Ausente significa que esta conversa não está visível no telefone. É a opção padrão, como nas versões anteriores. Os avisos só funcionam enquanto o RoliBot consegue acompanhar a conversa, inclusive pelo serviço em segundo plano.",
   "nrdDoneTitle": "Terminou",
   "nrdDoneSub": "Quando o Hermes termina de responder",
   "pekCronSwitchTitle": "Cron",
@@ -14434,8 +14434,8 @@
   "batOptimizedBody": "O Android pode atrasar os avisos enquanto o telemóvel está em repouso. Na Samsung, veja também Bateria → Apps em suspensão. Para chegarem logo, escolha «Sem restrições».",
   "batRestrictedBody": "O Android restringe esta app em segundo plano: os avisos podem não chegar. Retire a restrição no uso de bateria da app.",
   "batOpenSettings": "Abrir definições de bateria",
-  "batPromptTitle": "Mantém a Console ligada em segundo plano",
-  "batPromptBody": "O Android pode cortar a ligação ao saíres da Console. Nas definições de bateria, permite a utilização sem restrições.",
+  "batPromptTitle": "Mantém a RoliBot ligada em segundo plano",
+  "batPromptBody": "O Android pode cortar a ligação ao saíres da RoliBot. Nas definições de bateria, permite a utilização sem restrições.",
   "batPromptNotNow": "Agora não",
   "batPromptRestore": "Voltar a mostrar o aviso no Início",
   "batPushBatteryNote": "O Android pode atrasar os avisos ou cortar a ligação em segundo plano. Nas definições de bateria, permite a utilização sem restrições. Este passo é opcional.",
@@ -14447,7 +14447,7 @@
   "chatLiveSteps": "{count, plural, one{{count} passo} other{{count} passos}}",
   "assistRowTitle": "Assistente digital",
   "assistRowOn": "É o seu assistente digital: ao invocá-lo abre uma conversa nova com a voz pronta",
-  "assistRowOff": "Escolha o Console como assistente digital para abrir uma conversa nova com voz ao invocá-lo. Nunca lê o ecrã.",
+  "assistRowOff": "Escolha o RoliBot como assistente digital para abrir uma conversa nova com voz ao invocá-lo. Nunca lê o ecrã.",
   "subagentHistoricalUnavailable": "A conversa guardada já não tem os detalhes destes subagentes.",
   "lflHapticsTitle": "Resposta háptica",
   "lflHapticsSubtitle": "Uma vibração suave ao tocar, enviar e quando um turno termina. Se o toque do sistema estiver desativado, também fica em silêncio",
@@ -14471,7 +14471,7 @@
       }
     }
   },
-  "roomsUnreadableBody": "Esta versão do Console não consegue ler os dados delas, ou o servidor retornou um erro. Elas continuam no seu servidor e o Hermes Desktop pode abri-las.",
+  "roomsUnreadableBody": "Esta versão do RoliBot não consegue ler os dados delas, ou o servidor retornou um erro. Elas continuam no seu servidor e o Hermes Desktop pode abri-las.",
   "roomsUnreadableNamed": "Não carregadas: {names}",
   "@roomsUnreadableNamed": {
     "placeholders": {
@@ -14499,9 +14499,9 @@
       }
     }
   },
-  "roomsStaleBody": "Mostrando a última versão que o Console carregou. Tente novamente para atualizar.",
+  "roomsStaleBody": "Mostrando a última versão que o RoliBot carregou. Tente novamente para atualizar.",
   "roomsLoadFailedTitle": "Não foi possível carregar as salas",
-  "roomAttachmentsUnreadable": "Os arquivos desta mensagem não podem ser exibidos no Console",
+  "roomAttachmentsUnreadable": "Os arquivos desta mensagem não podem ser exibidos no RoliBot",
   "pb1215UnlistedChatsTitle": "{count, plural, =1{1 chat não aparece aqui} other{{count} chats não aparecem aqui}}",
   "@pb1215UnlistedChatsTitle": {
     "placeholders": {
@@ -15327,7 +15327,7 @@
   "agtTitle": "Agentes",
   "agtSubtitle": "Claude, Codex e outros no seu servidor",
   "agtActivateTitle": "Ative os agentes no seu servidor",
-  "agtActivateBody": "O Console instala o plugin console-agents no seu Hermes Dashboard. Depois você poderá conversar com Claude, Codex, OpenCode e outros agentes que já estejam no servidor, sem usar o terminal.",
+  "agtActivateBody": "O RoliBot instala o plugin console-agents no seu Hermes Dashboard. Depois você poderá conversar com Claude, Codex, OpenCode e outros agentes que já estejam no servidor, sem usar o terminal.",
   "agtActivate": "Ativar",
   "agtActivateHint": "Ative-os em Ajustes › Agentes",
   "agtActivating": "Instalando e ativando… Pode levar alguns minutos.",
@@ -15896,7 +15896,7 @@
   "hilPEditNote": "Editar a nota",
   "hilPNoteDone": "Concluído",
   "hilPPrFilesTab": "Arquivos",
-  "hilPPrFilesOther": "O Console só mostra os arquivos do pull request deste tópico; os deste, no navegador.",
+  "hilPPrFilesOther": "O RoliBot só mostra os arquivos do pull request deste tópico; os deste, no navegador.",
   "hilSNoticeGuarantee": "«Precisam de você» dos Tópicos: com o app aberto, o aviso chega na hora de qualquer servidor salvo. Com o app fechado, só se «Escutar em segundo plano» estiver ativado: então ele consulta a cada 1–3 minutos os servidores onde viu Tópicos, inclusive depois de reiniciar o celular. Não há notificações push: se você forçar a parada do app, ou se o Android ou a economia de bateria do fabricante parar o serviço, nada chega até você abri-lo; com o celular em repouso, o Android pode atrasar. Na primeira vez que lê um servidor, o que já esperava só aparece no app.",
   "i18n131AiR2EditWebhook": "Editar",
   "i18n131AiR2EditFormTitle": "Editar webhook",
@@ -16384,8 +16384,8 @@
   "cmbRepoNoIssues": "sem issues",
   "cmbForgeUnreachable": "Não foi possível ligar ao plugin de agentes deste servidor.",
   "whatsNewTitle": "Novidades desta versão",
-  "whatsNewHeading": "Novidades do Console {version}",
-  "whatsNewIntro": "O Console continua sendo o seu chat do Hermes de sempre. A novidade é que, a partir dele, você pode pôr os agentes do seu servidor para trabalhar e ver o que eles fazem (alterações, git e PRs) sem sair do celular.",
+  "whatsNewHeading": "Novidades do RoliBot {version}",
+  "whatsNewIntro": "O RoliBot continua sendo o seu chat do Hermes de sempre. A novidade é que, a partir dele, você pode pôr os agentes do seu servidor para trabalhar e ver o que eles fazem (alterações, git e PRs) sem sair do celular.",
   "whatsNewHowToTitle": "Como usar",
   "whatsNewHowToBody": "Diga ao chat «crie um tópico para isto», ou escolha um agente em «Conversar com» ao abrir um chat novo. É uma prévia: precisa do plugin console-agents com modo pessoal (ainda não publicado) no seu servidor, e não funciona pelo Gateway SSH.",
   "whatsNewTopicChat": "Conversa",
@@ -16411,7 +16411,7 @@
   "whatsNew150ChangesLastTurnTitle": "«Último turno» no Git",
   "whatsNew150ThreadsRooms": "Crie pelo celular salas em que de dois a seis bots discutem um tema, com líder e propósito; retome ou descarte uma discussão pausada.",
   "whatsNew150ThreadsRoomsTitle": "Salas de bots",
-  "whatsNew150ThreadsAgents": "Em prévia: passe trabalho para Claude, Codex, OpenCode ou outros agentes no seu servidor e acompanhe pelo Console, com o plugin console-agents.",
+  "whatsNew150ThreadsAgents": "Em prévia: passe trabalho para Claude, Codex, OpenCode ou outros agentes no seu servidor e acompanhe pelo RoliBot, com o plugin console-agents.",
   "whatsNew150ThreadsAgentsTitle": "Agentes do seu servidor",
   "whatsNew150ThreadsProjects": "Veja juntos os projetos de todos os seus bots e escolha qual bot cuida de cada tópico novo.",
   "whatsNew150ThreadsProjectsTitle": "Todos os seus projetos",

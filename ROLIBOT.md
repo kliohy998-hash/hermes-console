@@ -11,6 +11,10 @@ upstream app.
   (main flavor) and "Console QA" -> "RoliBot QA" (qa flavor).
 - Every user-visible "Hermes Console" string in lib/ and android/ -> "RoliBot",
   and standalone app-name "Console" literals -> "RoliBot".
+- Sentence-form app name "Console" in localization, notification, OAuth-callback
+  and launcher-widget strings -> "RoliBot". The server protocol/feature names
+  "Console Agents" and "Console Code" (and the X-Console-Agents-Ticket header)
+  were deliberately kept, as they name the gateway-side plugin protocol.
 - Android res strings that named the app (voice notification titles, rich
   notification brand, widget setup/ask labels, shortcut long label): "Hermes" -> "RoliBot".
 - applicationId: dev.xpetalab.hermesconsole -> com.rolibot.hermesconsole

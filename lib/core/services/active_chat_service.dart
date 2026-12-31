@@ -211,8 +211,8 @@ final _providerSetupSentence = RegExp(
   caseSensitive: false,
 );
 /// Desktop `isProviderSetupErrorMessage` (`lib/provider-setup-errors.ts`)
-/// over a failure as Console shows it: Hermes' sentence, or the instruction
-/// Console put in its place.
+/// over a failure as RoliBot shows it: Hermes' sentence, or the instruction
+/// RoliBot put in its place.
 bool isProviderSetupFailureText(String text) =>
     _providerSetupSentence.hasMatch(text) ||
     _providerCredentialWarningSentence.hasMatch(text) ||
@@ -1313,7 +1313,7 @@ bool _isCompactionCarrierRow(Map<String, dynamic> row) {
 /// content and timestamp and a new row id. Hermes folds both copies into one
 /// logical message (`hermes_state_messages._display_dedupe_key`: role,
 /// content, timestamp), represented by the live copy at the FIRST copy's
-/// position. Console reads the live tail from the API server and the older
+/// position. RoliBot reads the live tail from the API server and the older
 /// generation from the Dashboard, so both copies reached the list and the
 /// prompt was painted twice, the second time after the turn's earlier work.
 ///
@@ -5788,7 +5788,7 @@ class ActiveChat with WidgetsBindingObserver {
   // `sessions.changed` is a session-less broadcast (state.db moved) that
   // today only drives the subagent/process/control adaptive snapshot and
   // the session list — the OPEN transcript is never reconciled, so a
-  // message written by another surface (Desktop, another Console) can sit
+  // message written by another surface (Desktop, another RoliBot) can sit
   // unseen until an unrelated event happens to trigger a passive read.
   // This revision lets the chat screen distinguish "sessions.changed fired"
   // from every other reason `sessionInfo` gets emitted, so it can route the
@@ -7086,7 +7086,7 @@ class ActiveChat with WidgetsBindingObserver {
   }
 
   /// «Mostrar pregunta» ran and Hermes still waits, but no question could be
-  /// brought back (no runtime, RPC failure, or an entry Console cannot
+  /// brought back (no runtime, RPC failure, or an entry RoliBot cannot
   /// render). The notice then says so and offers retry / stop instead of a
   /// button that silently does nothing.
   bool _openRequestRecoveryFailed = false;
@@ -7522,7 +7522,7 @@ class ActiveChat with WidgetsBindingObserver {
 
   /// Sends a `session.control` goal action (pause/resume/unwait/clear). The
   /// live state updates from the next `session.control.update` push, not
-  /// optimistically here — Console shows what the server confirms, not what
+  /// optimistically here — RoliBot shows what the server confirms, not what
   /// it hopes happened.
   ///
   /// Whatever happens to the call, the state is read again from the server
@@ -10591,7 +10591,7 @@ class ActiveChat with WidgetsBindingObserver {
   /// chunk live and overlays it on the resumed rows
   /// (use-session-actions/index.ts:2109-2113 overlayConcurrentMessageChanges;
   /// segment-identity.ts:48-66 admitSegmentDelta drops what the snapshot
-  /// already holds). Console unbinds on the loss, so it keeps them here and
+  /// already holds). RoliBot unbinds on the loss, so it keeps them here and
   /// applies them once the snapshot is adopted.
   final List<TuiGatewayEvent> _recoveryHeldReplyChunks = <TuiGatewayEvent>[];
   String? _recoveryHeldRuntimeSessionId;
@@ -20689,7 +20689,7 @@ class ActiveChat with WidgetsBindingObserver {
         canonical == 'compress') {
       throw const TuiGatewayRpcError(
         'slash.exec',
-        'Command requires a dedicated Console adapter',
+        'Command requires a dedicated RoliBot adapter',
         code: 4004,
       );
     }
@@ -28596,7 +28596,7 @@ class ActiveChat with WidgetsBindingObserver {
   /// stopped it (apps/desktop/src/app/session/hooks/use-message-stream/
   /// gateway-event/message-stream.ts:143-212, `if (state.interrupted)`),
   /// trusting its transport's per-session seq dedupe (apps/shared/src/
-  /// json-rpc-gateway.ts: seq <= watermark is dropped). Console keeps its
+  /// json-rpc-gateway.ts: seq <= watermark is dropped). RoliBot keeps its
   /// fence and admits a start the fence cannot order only when the frame
   /// itself proves it is new: produced live on the socket this chat holds now
   /// (not replayed, not held during a replay), numbered by the same replay
@@ -32093,7 +32093,7 @@ class ActiveChat with WidgetsBindingObserver {
     if (_queueLease == QueueLease.parked) return false;
     final gateway = _desktopGateway;
     if (gateway == null) return true;
-    // This Console instance already owns the exact runtime it would submit to;
+    // This RoliBot instance already owns the exact runtime it would submit to;
     // active_list is only an arbitration fallback before runtime ownership.
     // Explicit resume is itself the user-owned authority to reacquire the exact
     // durable session for a parked text entry.
@@ -32364,7 +32364,7 @@ class ActiveChat with WidgetsBindingObserver {
     }
     // APK(e): a submit that reached the transport and lost its reply is not
     // resent automatically (o9e.F, o9e.java:470-740, rethrows; the app keeps
-    // it as a FailedSubmissionPayload, uo6.java:37, for the user). Console
+    // it as a FailedSubmissionPayload, uo6.java:37, for the user). RoliBot
     // marks it uncertain, which the drain never retries.
     // A text entry has no delivery object (measured: diag-apk-e2 prints
     // `delivery=null`), so the dispatch marker of the transport decides.
@@ -33859,7 +33859,7 @@ class ActiveChat with WidgetsBindingObserver {
     }
   }
 
-  /// Adopta un turno iniciado fuera de Console que `session.resume` demuestra
+  /// Adopta un turno iniciado fuera de RoliBot que `session.resume` demuestra
   /// posterior al terminal visible. No reenvía el prompt: solo abre una época
   /// nueva para que delta/complete, recovery y subagentes no compartan las
   /// vallas ni el timer del turno anterior.
@@ -34215,7 +34215,7 @@ class ActiveChat with WidgetsBindingObserver {
   /// Hermes Desktop renderiza `async_delegation_complete` desde el
   /// `display_metadata` DURABLE que devuelve su hidratación del almacén
   /// (`hydrateStoredSessionTranscript` → `/api/sessions/{id}/messages`,
-  /// hydration.ts:223/340). El REST 8642 que usa el terminal de Console
+  /// hydration.ts:223/340). El REST 8642 que usa el terminal de RoliBot
   /// (`_message_response`, api_server.py:2784) no incluye esa columna, así
   /// que tras adoptar un transcript con filas editoriales sin metadata se lee
   /// una vez el historial durable del runtime (`session.history`, que sí la

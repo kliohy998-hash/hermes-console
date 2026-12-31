@@ -115,7 +115,7 @@ const Map<String, String> notifZh = {
   "liveOffline": "连接已断开 · 正在重试…",
   "liveOfflineChip": "未连接",
   "keepAliveTitle": "Hermes 正在工作",
-  "keepAliveText": "Console 会保持连接直到完成",
+  "keepAliveText": "RoliBot 会保持连接直到完成",
   "liveFinishedTitle": "{who} · 已完成",
   "approvalNeedsOk": "允许运行“{cmd}”？",
   "approvalNeedsOk2": "请求权限 · {what}",

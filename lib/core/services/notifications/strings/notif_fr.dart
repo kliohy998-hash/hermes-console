@@ -115,7 +115,7 @@ const Map<String, String> notifFr = {
   "liveOffline": "Connexion perdue · nouvel essai…",
   "liveOfflineChip": "Déconn.",
   "keepAliveTitle": "Hermes travaille",
-  "keepAliveText": "Console garde la connexion jusqu’à la fin",
+  "keepAliveText": "RoliBot garde la connexion jusqu’à la fin",
   "liveFinishedTitle": "{who} · terminé",
   "approvalNeedsOk": "Autoriser « {cmd} » ?",
   "approvalNeedsOk2": "Demande une autorisation · {what}",

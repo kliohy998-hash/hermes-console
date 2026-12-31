@@ -115,7 +115,7 @@ const Map<String, String> notifKo = {
   "liveOffline": "연결 끊김 · 다시 시도 중…",
   "liveOfflineChip": "연결 끊김",
   "keepAliveTitle": "Hermes가 작업 중",
-  "keepAliveText": "끝날 때까지 Console이 연결을 유지합니다",
+  "keepAliveText": "끝날 때까지 RoliBot이 연결을 유지합니다",
   "liveFinishedTitle": "{who} · 완료",
   "approvalNeedsOk": "“{cmd}” 실행을 허용할까요?",
   "approvalNeedsOk2": "권한 요청 · {what}",
