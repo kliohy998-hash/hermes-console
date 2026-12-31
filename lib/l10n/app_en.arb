@@ -354,7 +354,7 @@
       }
     }
   },
-  "themesConsoleSection": "Hermes Console · {count}",
+  "themesConsoleSection": "RoliBot · {count}",
   "themesActivePrefix": "Active theme: ",
   "themesHint": "{count} built-in themes · tap to apply",
   "themesMyThemes": "My themes",
@@ -537,7 +537,7 @@
   "brwBlankPage": "Type an address above to browse.",
   "brwOpenExternal": "Open in browser",
   "brwNotShownTitle": "This file can't be shown here",
-  "brwNotShownBody": "Console's browser shows web pages. Open it in your browser to view or download it.",
+  "brwNotShownBody": "RoliBot's browser shows web pages. Open it in your browser to view or download it.",
   "brwServerAskTitle": "Open an address on your server?",
   "brwServerAskBody": "{page} wants to open {address}. That address is on your server and is reached over SSH. Continue only if you expected it.",
   "@brwServerAskBody": {
@@ -6676,7 +6676,7 @@
   "cb1215ShowLess": "Show less",
   "cb1215PlainCode": "text",
   "linkOpenOutsideTitle": "Open links outside",
-  "linkOpenOutsideDesc": "In your phone's browser, with your sessions and passwords. Off: in Console's browser. A link in the list opens in the other one on a long press.",
+  "linkOpenOutsideDesc": "In your phone's browser, with your sessions and passwords. Off: in RoliBot's browser. A link in the list opens in the other one on a long press.",
   "cs1215LoadingEarlier": "Loading earlier messages…",
   "tabletPickConversation": "Pick a conversation to open it here",
   "@tabletPickConversation": {
@@ -10893,7 +10893,7 @@
   "cnxTabSsh": "SSH",
   "sshGatewayMode": "Gateway SSH",
   "sshGatewayDashboardTunnel": "Dashboard tunnel",
-  "sshGatewayForeground": "Direct SSH works while Hermes Console is in the foreground.",
+  "sshGatewayForeground": "Direct SSH works while RoliBot is in the foreground.",
   "sshGatewayLimits": "Voice, extensions, Kanban, Console Agents, and background updates are unavailable in this mode.",
   "sshGatewayUnsupported": "This host does not support “hermes gateway tickets”. Update Hermes or use the Dashboard tunnel.",
   "sshGatewayNotRunning": "Start the Hermes gateway on the SSH host, then try again.",
@@ -12636,7 +12636,7 @@
       }
     }
   },
-  "lwpA11yOpenApp": "Open Hermes Console",
+  "lwpA11yOpenApp": "Open RoliBot",
   "nacNousWriteAddress": "Enter the address manually",
   "nacNousWaitingAddress": "Waiting for your address…",
   "nacNousOpenPortal": "Open Nous Portal",

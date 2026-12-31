@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // The Nous Portal account as one card: its state in plain words (connected,
 // with what tier and until when; free tier; not connected; not offered by

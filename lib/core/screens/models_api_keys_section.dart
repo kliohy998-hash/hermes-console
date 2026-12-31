@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // "API keys" of the Models screen: Desktop's Settings → Providers → API keys
 // (`providers-settings.tsx`, `credential-key-ui.tsx`). The rows come from the

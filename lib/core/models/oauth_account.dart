@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 
 /// One row of `GET /api/providers/oauth`: a provider that signs in with an
 /// account instead of an API key, with the state the server reports for it.

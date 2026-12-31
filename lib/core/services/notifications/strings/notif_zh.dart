@@ -91,7 +91,7 @@ const Map<String, String> notifZh = {
   "readAloudPaused": "朗读已暂停",
   "tool": "工具",
   "brand": "Hermes",
-  "testTitle": "Console",
+  "testTitle": "RoliBot",
   "livePhase": "正在思考",
   "livePhase2": "正在回复",
   "livePhase3": "正在压缩",

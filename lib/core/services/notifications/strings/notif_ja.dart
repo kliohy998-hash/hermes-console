@@ -91,7 +91,7 @@ const Map<String, String> notifJa = {
   "readAloudPaused": "読み上げを一時停止中",
   "tool": "ツール",
   "brand": "Hermes",
-  "testTitle": "Console",
+  "testTitle": "RoliBot",
   "livePhase": "考え中",
   "livePhase2": "返信中",
   "livePhase3": "コンテキストを圧縮中",

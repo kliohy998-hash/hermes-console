@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // A2UI prototype (FeatureFlags.a2uiCards, off): Console's own catalog. The
 // agent's payload is not trusted, so the catalog is the whole attack surface:
@@ -69,7 +69,7 @@ CatalogImplementation consoleA2uiCatalog() => CatalogImplementation(
   id: kConsoleA2uiCatalogId,
   components: [_noticiaCard],
   protocolVersion: A2uiProtocolVersion.v1_0,
-  title: 'Hermes Console',
+  title: 'RoliBot',
   description: 'Native cards Console draws inside a chat reply.',
 );
 

@@ -91,7 +91,7 @@ const Map<String, String> notifKo = {
   "readAloudPaused": "읽기 일시 중지됨",
   "tool": "도구",
   "brand": "Hermes",
-  "testTitle": "Console",
+  "testTitle": "RoliBot",
   "livePhase": "생각 중",
   "livePhase2": "응답 중",
   "livePhase3": "컨텍스트 압축 중",

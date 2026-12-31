@@ -489,7 +489,7 @@
       }
     }
   },
-  "themesConsoleSection": "Hermes Console · {count}",
+  "themesConsoleSection": "RoliBot · {count}",
   "@themesConsoleSection": {
     "placeholders": {
       "count": {
@@ -748,7 +748,7 @@
   "brwBlankPage": "Escribe una dirección arriba para navegar.",
   "brwOpenExternal": "Abrir en el navegador",
   "brwNotShownTitle": "Este archivo no se puede mostrar aquí",
-  "brwNotShownBody": "El navegador de Console muestra páginas web. Ábrelo en tu navegador para verlo o descargarlo.",
+  "brwNotShownBody": "El navegador de RoliBot muestra páginas web. Ábrelo en tu navegador para verlo o descargarlo.",
   "brwServerAskTitle": "¿Abrir una dirección de tu servidor?",
   "brwServerAskBody": "{page} quiere abrir {address}. Esa dirección está en tu servidor y se alcanza por SSH. Continúa solo si lo esperabas.",
   "@brwServerAskBody": {
@@ -13771,7 +13771,7 @@
   "cnxTabSsh": "SSH",
   "sshGatewayMode": "SSH al gateway",
   "sshGatewayDashboardTunnel": "Túnel al Dashboard",
-  "sshGatewayForeground": "El acceso SSH directo funciona mientras Hermes Console está en primer plano.",
+  "sshGatewayForeground": "El acceso SSH directo funciona mientras RoliBot está en primer plano.",
   "sshGatewayLimits": "La voz, las extensiones, Kanban, Console Agents y las actualizaciones en segundo plano no están disponibles en este modo.",
   "sshGatewayUnsupported": "El servidor no admite «hermes gateway tickets». Actualiza Hermes o usa el túnel al Dashboard.",
   "sshGatewayNotRunning": "Inicia el gateway de Hermes en el servidor SSH y vuelve a intentarlo.",
@@ -15747,7 +15747,7 @@
       }
     }
   },
-  "lwpA11yOpenApp": "Abrir Hermes Console",
+  "lwpA11yOpenApp": "Abrir RoliBot",
   "nacNousWriteAddress": "Escribir la dirección a mano",
   "nacNousWaitingAddress": "Esperando tu dirección…",
   "nacNousOpenPortal": "Abrir Nous Portal",

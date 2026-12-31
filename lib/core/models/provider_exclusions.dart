@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 
 /// `model_catalog.excluded_providers` of a Hermes profile: provider ids (or
 /// aliases, in any case) Hermes leaves out of every model list it builds —

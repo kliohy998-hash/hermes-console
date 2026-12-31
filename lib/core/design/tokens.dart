@@ -7,7 +7,7 @@ import '../theme/box_fill.dart';
 import '../theme/lines.dart';
 import '../theme/theme_contrast.dart';
 
-/// Design tokens of spec 080 ("one design system for all of Hermes Console").
+/// Design tokens of spec 080 ("one design system for all of RoliBot").
 ///
 /// The values are taken from the Bot profile screen, the design reference.
 /// Everything visual in `lib/core/design` reads from here; screens should use

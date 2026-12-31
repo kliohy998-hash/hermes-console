@@ -2,7 +2,7 @@
 //
 // Inspirado en la tabla STATE_STYLE del HUD de Jarvis (eadmin2/jarvis_ai:
 // server/hud/index.html), que define por estado: velocidad de giro del anillo,
-// color, intensidad de glow y pulso. Aquí lo adaptamos a Hermes Console: los
+// color, intensidad de glow y pulso. Aquí lo adaptamos a RoliBot: los
 // colores salen SIEMPRE de los tokens del tema (HermesThemeColors), nunca del
 // cian hardcodeado de Jarvis, para integrarse con la estética ámbar y respetar
 // todos los temas. Es una capa de PRESENTACIÓN pura sobre [VoicePhase]: no toca

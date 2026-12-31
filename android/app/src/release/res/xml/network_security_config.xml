@@ -2,7 +2,7 @@
 <!--
   RELEASE network security config.
 
-  La app solo se conecta al gateway Hermes self-hosted que el PROPIO usuario
+  La app solo se conecta al gateway RoliBot self-hosted que el PROPIO usuario
   configura (LAN, Tailscale o dominio); nunca carga contenido web de terceros.
   El caso de uso principal incluye gateways por HTTP en IP de Tailscale
   (100.64.0.0/10) o de LAN privada. El network_security_config de Android NO

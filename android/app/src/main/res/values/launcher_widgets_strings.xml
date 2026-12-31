@@ -11,7 +11,7 @@
 
     <!-- Quick chat -->
     <string name="lw_new">New</string>
-    <string name="lw_ask_hint">Ask Hermes…</string>
+    <string name="lw_ask_hint">Ask RoliBot…</string>
     <string name="lw_ask_hint_named">Ask %1$s…</string>
     <string name="lw_new_description">New chat</string>
     <string name="lw_voice_description">New voice chat</string>
@@ -19,9 +19,9 @@
     <string name="lw_open_description">Open Console</string>
 
     <!-- Now -->
-    <string name="lw_agent">Hermes</string>
+    <string name="lw_agent">RoliBot</string>
     <string name="lw_calm">All quiet</string>
-    <string name="lw_setup">Set up Hermes</string>
+    <string name="lw_setup">Set up RoliBot</string>
     <string name="lw_setup_hint">Open Console to start</string>
     <string name="lw_no_connection">No connection</string>
     <string name="lw_since">since %1$s</string>
@@ -169,7 +169,7 @@
     <string name="lw_sample_task">Publish the release</string>
     <string name="lw_sample_task_line">Builder · in progress</string>
     <string name="lw_sample_room_line">Builder is answering</string>
-    <string name="lw_sample_run_title">Hermes · Terminal</string>
+    <string name="lw_sample_run_title">RoliBot · Terminal</string>
     <string name="lw_sample_run_about">Weekly report</string>
     <string name="lw_sample_timer" translatable="false">0:42</string>
 

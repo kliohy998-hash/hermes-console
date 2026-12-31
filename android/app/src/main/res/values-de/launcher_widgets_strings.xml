@@ -8,15 +8,15 @@
     <string name="lw_cron_name">Cron</string>
     <string name="lw_cron_description">Die nächste geplante Aufgabe; im großen Widget alle, auch fehlgeschlagene</string>
     <string name="lw_new">Neu</string>
-    <string name="lw_ask_hint">Frag Hermes…</string>
+    <string name="lw_ask_hint">Frag RoliBot…</string>
     <string name="lw_ask_hint_named">Frag %1$s…</string>
     <string name="lw_new_description">Neuer Chat</string>
     <string name="lw_voice_description">Neuer Sprachchat</string>
     <string name="lw_camera_description">Neuer Chat mit Kamera</string>
     <string name="lw_open_description">Console öffnen</string>
-    <string name="lw_agent">Hermes</string>
+    <string name="lw_agent">RoliBot</string>
     <string name="lw_calm">Alles ruhig</string>
-    <string name="lw_setup">Hermes einrichten</string>
+    <string name="lw_setup">RoliBot einrichten</string>
     <string name="lw_setup_hint">Zum Starten Console öffnen</string>
     <string name="lw_no_connection">Keine Verbindung</string>
     <string name="lw_since">seit %1$s</string>
@@ -150,7 +150,7 @@
     <string name="lw_sample_task">Version veröffentlichen</string>
     <string name="lw_sample_task_line">Builder · läuft</string>
     <string name="lw_sample_room_line">Builder antwortet</string>
-    <string name="lw_sample_run_title">Hermes · Terminal</string>
+    <string name="lw_sample_run_title">RoliBot · Terminal</string>
     <string name="lw_sample_run_about">Wochenbericht</string>
 
     <!-- Quick Settings tiles -->

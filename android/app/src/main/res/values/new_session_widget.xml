@@ -3,8 +3,8 @@
      The launcher widgets have their own file: launcher_widgets_strings.xml. -->
 <resources>
     <string name="new_session_shortcut_short_label">New conversation</string>
-    <string name="new_session_shortcut_long_label">Start a new Hermes conversation</string>
+    <string name="new_session_shortcut_long_label">Start a new RoliBot conversation</string>
     <string name="hermes_widget_not_configured">Not configured</string>
-    <string name="hermes_widget_setup_action">Set up Hermes</string>
-    <string name="new_session_target_package" translatable="false">dev.xpetalab.hermesconsole</string>
+    <string name="hermes_widget_setup_action">Set up RoliBot</string>
+    <string name="new_session_target_package" translatable="false">com.rolibot.hermesconsole</string>
 </resources>

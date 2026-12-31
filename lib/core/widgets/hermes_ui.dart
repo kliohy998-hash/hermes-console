@@ -1,4 +1,4 @@
-// Design system de Hermes Console — componentes base compartidos.
+// Design system de RoliBot — componentes base compartidos.
 //
 // Lenguaje visual (docs/design/): charcoal casi negro, bordes 1px sutiles,
 // ámbar con moderación, iconos dentro de tiles cuadrados redondeados,

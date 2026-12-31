@@ -215,7 +215,7 @@ final class ThemeMetadata {
   final String? description;
 
   const ThemeMetadata({
-    this.createdWith = 'Hermes Console',
+    this.createdWith = 'RoliBot',
     this.createdWithSchema = themeProfileSchemaVersion,
     this.derivationVersion = 1,
     this.description,

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // A2UI prototype (FeatureFlags.a2uiCards, off): a finished reply's ```a2ui
 // fence, drawn with Console's own catalog. Whatever is not exactly a surface

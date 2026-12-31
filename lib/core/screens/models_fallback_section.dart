@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // "Fallback models" of the Models screen: Desktop's Settings → Model →
 // Fallback models (`fallback-models-field.tsx`). The chain is the profile's

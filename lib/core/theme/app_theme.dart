@@ -1351,7 +1351,7 @@ class AppTheme {
     // ── Console: the default, in the icon's graphite and terracotta ──
     HermesThemePreset(
       id: 'console',
-      name: 'Console',
+      name: 'RoliBot',
       tagline: 'graphite · terracotta',
       brightness: Brightness.dark,
       colors: _consolePalette,
@@ -1364,7 +1364,7 @@ class AppTheme {
     ),
     HermesThemePreset(
       id: 'console-light',
-      name: 'Console',
+      name: 'RoliBot',
       tagline: 'porcelain · terracotta',
       brightness: Brightness.light,
       colors: _consoleLightPalette,

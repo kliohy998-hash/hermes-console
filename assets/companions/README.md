@@ -1,6 +1,6 @@
 # Companions (Fase A) — mascotas locales
 
-Galería **local** de mascotas cosméticas ("Companion") para Hermes Console.
+Galería **local** de mascotas cosméticas ("Companion") para RoliBot.
 Contrato público: [`docs/PETDEX_CONTRACT.md`](../../docs/PETDEX_CONTRACT.md).
 
 ## Estructura

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // "Accounts" of the Models screen. The rows and their state are the
 // server's `GET /api/providers/oauth` for the profile on screen: the

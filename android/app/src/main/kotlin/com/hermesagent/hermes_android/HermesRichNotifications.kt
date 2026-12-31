@@ -926,7 +926,7 @@ internal object HermesRichNotifications {
                 .setVisibility(NotificationCompat.VISIBILITY_PRIVATE)
         // Quiet (non-approval) cards join ONE app-wide group while several
         // are shown, so the lock screen folds them into a single summary row
-        // ("Hermes Console · 3 more"). A lone card stays ungrouped: Android
+        // ("RoliBot · 3 more"). A lone card stays ungrouped: Android
         // 16 folds single-child groups into an "Aggregate" bundle whose rows
         // lose the conversation avatar. Approvals never join it.
         val summaryLine = args.str("summaryLine")

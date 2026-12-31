@@ -35,7 +35,7 @@ class AvatarDetailsIndent extends StatelessWidget {
   );
 }
 
-/// «HERMES CONSOLE» / «hermes» se muestra en «Hermes Console»; un nombre con
+/// «HERMES CONSOLE» / «hermes» se muestra en «RoliBot»; un nombre con
 /// mayúsculas mezcladas se respeta tal cual.
 String displayAgentName(String raw) {
   final name = raw.trim();

@@ -92,7 +92,7 @@ const Map<String, String> notifPt = {
   "readAloudPaused": "Leitura em pausa",
   "tool": "ferramenta",
   "brand": "Hermes",
-  "testTitle": "Console",
+  "testTitle": "RoliBot",
   "livePhase": "Pensando",
   "livePhase2": "Respondendo",
   "livePhase3": "Compactando",

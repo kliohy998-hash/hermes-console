@@ -105,11 +105,11 @@ String gatewayPlatformStateLabel(Strings s, String state) => switch (state) {
   _ => state,
 };
 
-/// Estado del único canal que consume Hermes Console.
+/// Estado del único canal que consume RoliBot.
 ///
 /// `/api/status` también publica conectores de terceros configurados en el
 /// servidor. No forman parte de esta aplicación y no deben aparecer como un
-/// fallo de Hermes Console. La app se comunica exclusivamente por
+/// fallo de RoliBot. La app se comunica exclusivamente por
 /// `api_server`, por lo que la UI aplica una allowlist explícita.
 Map<String, String> currentGatewayPlatformStates(Map<String, dynamic>? status) {
   final raw = status?['gateway_platforms'];
@@ -4391,7 +4391,7 @@ class _AboutCardState extends State<_AboutCard> {
       child: _HistoryCleanupActionRow(
         actionKey: const ValueKey('about-hermes-console'),
         icon: HIcons.info_outline,
-        title: 'Console',
+        title: 'RoliBot',
         subtitle: Strings.of(
           context,
         ).setClientVersion(_version.isNotEmpty ? _version : '…'),

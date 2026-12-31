@@ -866,7 +866,7 @@ class RichNotificationBuilder {
       'shortcutIconPath': ?shortcutIconPath,
       'accent': accent,
       'summaryLabel': t.alertsLabel,
-      // Lock-safe line of the grouped "Hermes Console · N more" summary:
+      // Lock-safe line of the grouped "RoliBot · N more" summary:
       // the same name the public version already shows, plus the state.
       'summaryLine': '$lockName · ${t.summaryState(accent)}',
     };

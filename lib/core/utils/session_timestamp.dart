@@ -1,4 +1,4 @@
-/// Hermes Console recibe timestamps de distintas fuentes (API REST, Dashboard,
+/// RoliBot recibe timestamps de distintas fuentes (API REST, Dashboard,
 /// Desktop, borradores locales, snapshots sintéticos) y, por errores históricos
 /// o gateways antiguos, algunos llegan en segundos y otros en milisegundos.
 ///

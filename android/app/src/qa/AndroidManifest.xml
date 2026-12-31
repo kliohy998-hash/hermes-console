@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <application
-        android:label="Console QA"
+        android:label="RoliBot QA"
         tools:replace="android:label">
         <!-- QA-only: renders the real launcher widgets with sample data to PNG. -->
         <activity

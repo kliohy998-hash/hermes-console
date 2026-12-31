@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // The two pieces every block of the Models page is drawn with: the quiet
 // uppercase label above a block and the tonal surface a block sits on.

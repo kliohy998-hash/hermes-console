@@ -8,15 +8,15 @@
     <string name="lw_cron_name">Cron</string>
     <string name="lw_cron_description">La prossima attività programmata; nel widget grande, tutte le attività con gli errori in vista</string>
     <string name="lw_new">Nuova</string>
-    <string name="lw_ask_hint">Chiedi a Hermes…</string>
+    <string name="lw_ask_hint">Chiedi a RoliBot…</string>
     <string name="lw_ask_hint_named">Chiedi a %1$s…</string>
     <string name="lw_new_description">Nuova chat</string>
     <string name="lw_voice_description">Nuova chat vocale</string>
     <string name="lw_camera_description">Nuova chat con la fotocamera</string>
     <string name="lw_open_description">Apri Console</string>
-    <string name="lw_agent">Hermes</string>
+    <string name="lw_agent">RoliBot</string>
     <string name="lw_calm">Tutto tranquillo</string>
-    <string name="lw_setup">Configura Hermes</string>
+    <string name="lw_setup">Configura RoliBot</string>
     <string name="lw_setup_hint">Apri Console per iniziare</string>
     <string name="lw_no_connection">Nessuna connessione</string>
     <string name="lw_since">dalle %1$s</string>
@@ -150,7 +150,7 @@
     <string name="lw_sample_task">Pubblicare la versione</string>
     <string name="lw_sample_task_line">Builder · in corso</string>
     <string name="lw_sample_room_line">Builder risponde</string>
-    <string name="lw_sample_run_title">Hermes · Terminale</string>
+    <string name="lw_sample_run_title">RoliBot · Terminale</string>
     <string name="lw_sample_run_about">Resoconto settimanale</string>
 
     <!-- Quick Settings tiles -->

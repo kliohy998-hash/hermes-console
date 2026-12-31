@@ -83,7 +83,7 @@ SOFTWARE.
     if (!_appLicensesRegistered) {
       LicenseRegistry.addLicense(() async* {
         final projectLicense = await rootBundle.loadString('LICENSE');
-        yield LicenseEntryWithLineBreaks(const ['Console'], projectLicense);
+        yield LicenseEntryWithLineBreaks(const ['RoliBot'], projectLicense);
         yield const LicenseEntryWithLineBreaks([
           'hermes-android (upstream)',
         ], _upstreamMitNotice);
@@ -169,7 +169,7 @@ SOFTWARE.
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Console',
+                      'RoliBot',
                       style: HermesType.display.copyWith(
                         color: colors.textPrimary,
                       ),
@@ -214,7 +214,7 @@ SOFTWARE.
               subtitle: s.aboutThirdParty,
               onTap: () => showLicensePage(
                 context: context,
-                applicationName: 'Console',
+                applicationName: 'RoliBot',
                 applicationVersion: 'v$_version',
               ),
             ),

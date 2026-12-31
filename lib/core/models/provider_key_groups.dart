@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 
 /// One provider card built from `GET /api/env`, the source Desktop's
 /// Providers settings use (`buildProviderKeyGroups`): every provider Hermes

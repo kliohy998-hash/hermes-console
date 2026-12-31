@@ -361,7 +361,7 @@ abstract final class ThemeProfileCodec {
     final createdWith = _boundedMetadataString(
       metadataMap,
       'created_with',
-      fallback: 'Hermes Console',
+      fallback: 'RoliBot',
       maxLength: 48,
     );
     final createdWithSchema = _positiveMetadataInt(

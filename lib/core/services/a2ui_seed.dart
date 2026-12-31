@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 import '../config/feature_flags.dart';
 import '../widgets/chat/a2ui/console_a2ui_catalog.dart'
     show kConsoleA2uiCatalogId;

@@ -1,4 +1,4 @@
-/// The design tokens of Hermes Console in one import (audit 1.4.0, §3).
+/// The design tokens of RoliBot in one import (audit 1.4.0, §3).
 ///
 /// One scale per family, from the approved mocks (v25, 134 state A, 136 v2-A)
 /// and Cadu: spacing, radii and type ([HermesSpace], [HermesRadius],

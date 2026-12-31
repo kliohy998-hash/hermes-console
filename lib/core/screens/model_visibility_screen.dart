@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2026 Hermes Console contributors
+// SPDX-FileCopyrightText: 2026 RoliBot contributors
 //
 // "Edit models": which models of the connected providers the pickers offer.
 // Desktop's model-visibility dialog (`components/model-visibility-dialog.tsx`)

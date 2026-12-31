@@ -36,7 +36,7 @@ import 'room_watcher.dart';
 
 /// Android receivers of the Bot Mode widget family.
 const botModeWidgetProviders = <String>[
-  // The original Hermes Console widgets are refreshed by
+  // The original RoliBot widgets are refreshed by
   // HermesHomeWidgetPublisher, not by this listener.
   'com.hermesagent.hermes_android.HermesBotsWidgetProvider',
   'com.hermesagent.hermes_android.HermesNeedsYouWidgetProvider',
